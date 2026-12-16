@@ -1,0 +1,3 @@
+Cartinhas da Manu
+
+As 25 mensagens enviadas foram organizadas em cartinhas.json. O site apresenta cada uma em um cartão interativo. Para acrescentar novas mensagens, atualize esse arquivo e a lista CARTINHAS no index.html.

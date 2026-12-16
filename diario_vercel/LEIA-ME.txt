@@ -1,0 +1,7 @@
+DIÁRIO DA MANU — EDIÇÃO ESPECIAL DE NASCIMENTO
+
+O site mantém a página principal, o cantinho das cartinhas e as lembranças que já estavam no projeto. Foram acrescentadas seis fotos originais do nascimento, em uma nova seção com legendas e visualização ampliada. As fotos não foram recriadas nem tiveram rostos ou corpos alterados.
+
+A música “Aos olhos do Pai” foi incluída como áudio de fundo com botão de tocar/pausar. Ao entrar no diário pelo botão de senha, o site tenta iniciar a música; alguns navegadores podem exigir um toque no botão de música. O player também está disponível na página das cartinhas.
+
+PUBLICAÇÃO: extraia este ZIP e envie o conteúdo da pasta diario_vercel para a Vercel, substituindo os arquivos da versão anterior.
